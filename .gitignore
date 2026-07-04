@@ -1,0 +1,28 @@
+# Node dependency folders
+node_modules/
+Client/node_modules/
+Server/node_modules/
+
+# Production builds
+Client/dist/
+dist/
+
+# Environment configurations and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+Server/.env
+
+# Local database file
+Server/uploads/mock_db.json
+
+# Local file uploads (keep only the structure)
+Server/uploads/*
+!Server/uploads/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
